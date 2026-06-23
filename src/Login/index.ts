@@ -13,7 +13,14 @@ export class Login {
     this.el.innerHTML = `
       <div id="login-screen">
         <div class="login-card">
-          <div class="stamp lg" id="login-stamp"></div>
+          <div class="stamp lg" id="login-stamp">
+          <svg viewBox="0 0 100 100" width="76" height="76">
+                <circle cx="50" cy="50" r="47" fill="none" stroke="#B6481E" stroke-width="2.5"></circle>
+                <circle cx="50" cy="50" r="40" fill="none" stroke="#B6481E" stroke-width="1" stroke-dasharray="2 3"></circle>
+                <path d="M27 64 L27 37 L41 57 L50 39 L59 57 L73 37 L73 64" stroke="#1E2A42" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+                <circle cx="50" cy="26" r="5" fill="#1E2A42"></circle>
+          </svg>
+          </div>
           <h1>Maman Solution</h1>
           <div class="tag">Gestion des ventes simplifiée</div>
           <div class="field" id="field-user">
