@@ -1,7 +1,7 @@
 {
   "name": "ms-login",
   "private": false,
-  "version": "v1.0.4",
+  "version": "v1.0.5",
   "type": "module",
   "main": "./dist/ms-login.js",
   "module": "./dist/ms-login.js",
@@ -11,7 +11,7 @@
   ],
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "vite build && tsc -p tsconfig.json",
     "test": "npx vitest run",
     "test -- --coverage": "npx vitest run --coverage",
     "preview": "vite preview",
