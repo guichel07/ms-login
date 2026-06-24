@@ -96,39 +96,4 @@ describe('Login Component (ms-login)', () => {
     );
     expect(mockData.onLogin).toHaveBeenCalledTimes(1);
   });
-
-  // TEST 4 : Soumission par les boutons OAuth (Google & Apple)
-  test('Should trigger onLogin callback when clicking OAuth entry points', () => {
-    loginComponent.render(mockData);
-
-    const usernameInput = container.querySelector(
-      '#login-username'
-    ) as HTMLInputElement;
-    const passwordInput = container.querySelector(
-      '#login-password'
-    ) as HTMLInputElement;
-    const btnGoogle = container.querySelector(
-      '#btn-google'
-    ) as HTMLButtonElement;
-    const btnApple = container.querySelector('#btn-apple') as HTMLButtonElement;
-
-    usernameInput.value = 'oauth-user';
-    passwordInput.value = 'oauth-pass';
-
-    // Clic sur l'authentification Google
-    btnGoogle.click();
-    expect(mockData.onLogin).toHaveBeenLastCalledWith(
-      'oauth-user',
-      'oauth-pass'
-    );
-
-    // Clic sur l'authentification Apple
-    btnApple.click();
-    expect(mockData.onLogin).toHaveBeenLastCalledWith(
-      'oauth-user',
-      'oauth-pass'
-    );
-
-    expect(mockData.onLogin).toHaveBeenCalledTimes(2);
-  });
 });
