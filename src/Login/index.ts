@@ -34,12 +34,18 @@ export class Login {
               <button type="button" id="toggle-password" style="background:none; border:none; cursor:pointer; color:var(--ink-muted); padding:0 4px;">👁</button>
             </div>
           </div>
-          <div class="forgot">Mot de passe oublié ?</div>
+          <div style="display:flex; justify-content:center; margin-bottom:18px;">
+            <div style="background:var(--paper-deep); border:1px solid var(--paper-line); border-radius:20px; padding:6px 14px; display:flex; align-items:center; gap:6px;">
+              <div style="width:6px; height:6px; border-radius:50%; background:var(--clay);"></div>
+              <span style="font-family:var(--font-mono); font-size:8px; color:var(--ink-muted); letter-spacing:.08em; font-weight:600;">ESPACE VENDEUR</span>
+              <div style="width:6px; height:6px; border-radius:50%; background:var(--gold);"></div>
+            </div>
+          </div>
           <button class="btn-primary" id="btn-login">Se connecter</button>
-          <div class="or-row"><div class="line"></div><span>OU CONTINUER AVEC</span><div class="line"></div></div>
-          <div class="oauth-row">
-            <button class="oauth-btn" id="btn-google">Google</button>
-            <button class="oauth-btn" id="btn-apple">Apple</button>
+          <div style="margin-top:20px; border-top:1px dashed var(--paper-line); padding-top:16px; display:flex; align-items:center; justify-content:center; gap:8px;">
+            <div style="height:1px; flex:1; background:repeating-linear-gradient(90deg, var(--clay) 0 6px, transparent 6px 12px);"></div>
+            <span style="font-family:var(--font-mono); font-size:8px; color:var(--ink-muted); letter-spacing:.08em; white-space:nowrap;">MAMAN SOLUTION</span>
+            <div style="height:1px; flex:1; background:repeating-linear-gradient(90deg, var(--gold) 0 6px, transparent 6px 12px);"></div>
           </div>
         </div>
       </div>
