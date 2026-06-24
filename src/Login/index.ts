@@ -29,7 +29,10 @@ export class Login {
           </div>
           <div class="field" id="field-pass">
             <label>Mot de passe</label>
-            <input type="password" id="login-password" placeholder="•••••••••">
+            <div style="display:flex; align-items:center;">
+              <input type="password" id="login-password" placeholder="•••••••••" style="flex:1;">
+              <button type="button" id="toggle-password" style="background:none; border:none; cursor:pointer; color:var(--ink-muted); padding:0 4px;">👁</button>
+            </div>
           </div>
           <div class="forgot">Mot de passe oublié ?</div>
           <button class="btn-primary" id="btn-login">Se connecter</button>
@@ -75,5 +78,13 @@ export class Login {
       .querySelector('#btn-google')
       ?.addEventListener('click', handleLogin);
     this.el.querySelector('#btn-apple')?.addEventListener('click', handleLogin);
+
+    const toggleBtn = this.el.querySelector<HTMLElement>('#toggle-password')!;
+
+    toggleBtn.addEventListener('click', () => {
+      const isPassword = passwordInput.type === 'password';
+      passwordInput.type = isPassword ? 'text' : 'password';
+      toggleBtn.textContent = isPassword ? '🙈' : '👁';
+    });
   }
 }
