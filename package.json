@@ -1,8 +1,11 @@
 {
   "name": "ms-login",
   "private": false,
-  "version": "v1.0.1",
+  "version": "v1.0.2",
   "type": "module",
+  "main": "./dist/ms-login.js",
+  "module": "./dist/ms-login.js",
+  "types": "./dist/index.d.ts",
   "files": [
     "dist/"
   ],
