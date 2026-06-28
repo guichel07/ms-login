@@ -8,7 +8,20 @@ export class Login {
   constructor(mountPoint: HTMLElement) {
     this.el = mountPoint;
   }
+  showError(message: string = 'Identifiants incorrects'): void {
+    const errorEl = this.el.querySelector<HTMLElement>('#login-error');
+    const msgEl = this.el.querySelector<HTMLElement>('#login-error-msg');
+    if (errorEl && msgEl) {
+      msgEl.textContent = message;
+      errorEl.classList.add('show');
+    }
+  }
 
+  removeError(): void {
+    this.el
+      .querySelector<HTMLElement>('#login-error')
+      ?.classList.remove('show');
+  }
   render(interfaceRender: RenderInterfaceLogin): void {
     this.el.innerHTML = `
       <div id="login-screen">
@@ -23,6 +36,10 @@ export class Login {
           </div>
           <h1>Maman Solution</h1>
           <div class="tag">Gestion des ventes simplifiée</div>
+          <div id="login-error">
+            <span class="ic">⚠</span>
+            <span class="msg" id="login-error-msg">Identifiants incorrects</span>
+          </div>
           <div class="field" id="field-user">
             <label>Nom d'utilisateur</label>
             <input type="text" id="login-username" placeholder="vendeur@maman.com">

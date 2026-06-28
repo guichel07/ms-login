@@ -1,7 +1,7 @@
 {
   "name": "ms-login",
   "private": false,
-  "version": "v1.0.8",
+  "version": "v1.0.9",
   "type": "module",
   "main": "./dist/ms-login.js",
   "module": "./dist/ms-login.js",
@@ -33,6 +33,6 @@
     "vitest": "^4.1.9"
   },
   "dependencies": {
-    "tek-ms-ds": "^1.0.11"
+    "tek-ms-ds": "^1.0.13"
   }
 }
